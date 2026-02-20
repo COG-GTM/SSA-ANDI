@@ -38,6 +38,37 @@ If you would like to contribute to ANDI's development, some background knowledge
 
 ANDI offers the ability to inspect focusable elements, images, data tables, page structure, color contrast, in-depth link and button analysis, and hidden content detection.
 
+## Development Setup
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) >= 18.0.0
+- npm (included with Node.js)
+
+### Install Dependencies
+```bash
+npm install
+```
+
+### Build
+```bash
+npm run build
+```
+This produces output in the `dist/` directory:
+- `dist/andi.js` - Unminified IIFE bundle with source maps
+- `dist/andi.min.js` - Minified IIFE bundle for production
+
+### Lint
+```bash
+npm run lint
+```
+
+### Type Check
+```bash
+npm run type-check
+```
+
+For more details on the TypeScript migration plan, see [docs/typescript-migration.md](docs/typescript-migration.md).
+
 ## Who maintains ANDI?
 
 ANDI is maintained by the Accessible Solutions Branch at SSA.
